@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Coffee Lovers | Coffee &amp; Slow Living in Cairo</title>
+<meta name="description" content="Coffee Lovers is a small Cairo cafe for slow mornings: house-roasted beans, a slow brew bar and a menu built around fresh pastry and pressed sandwiches.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Floating beans -->
+<div class="floating-beans" aria-hidden="true">
+    <svg class="bean" width="46" height="60" viewBox="0 0 46 60"><ellipse cx="23" cy="30" rx="21" ry="28" fill="#4A3228"/><path d="M23 4 C14 20 32 40 23 56" stroke="#FAF6F0" stroke-width="2.5" fill="none"/></svg>
+    <svg class="bean" width="38" height="50" viewBox="0 0 46 60"><ellipse cx="23" cy="30" rx="21" ry="28" fill="#231712"/><path d="M23 4 C14 20 32 40 23 56" stroke="#FAF6F0" stroke-width="2.5" fill="none"/></svg>
+    <svg class="bean" width="52" height="66" viewBox="0 0 46 60"><ellipse cx="23" cy="30" rx="21" ry="28" fill="#B88A58"/><path d="M23 4 C14 20 32 40 23 56" stroke="#FAF6F0" stroke-width="2.5" fill="none"/></svg>
+    <svg class="bean" width="34" height="44" viewBox="0 0 46 60"><ellipse cx="23" cy="30" rx="21" ry="28" fill="#4A3228"/><path d="M23 4 C14 20 32 40 23 56" stroke="#FAF6F0" stroke-width="2.5" fill="none"/></svg>
+</div>
+
+<!-- Header -->
+<header>
+    <a href="#top" class="logo">COFFEE LOVERS<span>COFFEE &amp; SLOW LIVING</span></a>
+    <nav>
+        <ul>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#menu">Menu</a></li>
+            <li><a href="#visit">Visit</a></li>
+        </ul>
+    </nav>
+    <button class="cart-btn" id="cartBtn" type="button" aria-label="Open cart">
+        Cart <span id="cartCount">(0)</span>
+    </button>
+</header>
+
+<!-- Hero -->
+<section class="hero" id="top">
+    <div class="hero-content">
+        <span class="hero-badge">Maadi, Cairo</span>
+        <h1>Coffee worth slowing down for.</h1>
+        <p>We roast in small batches, brew one cup at a time and keep the music low. Come for the espresso, stay for the quiet.</p>
+        <div class="hero-btns">
+            <a href="#menu" class="btn-primary">See the Menu</a>
+            <a href="#visit" class="btn-outline">Find Us</a>
+        </div>
+        <p class="hero-tagline">Open daily 8:00 AM &ndash; 11:00 PM</p>
+    </div>
+
+    <div class="hero-visual">
+        <div class="coffee-card-visual">
+            <svg class="steam-container" viewBox="0 0 160 100" aria-hidden="true">
+                <path class="steam-path" d="M40 92 C28 72 50 58 40 34"/>
+                <path class="steam-path" d="M80 92 C68 70 92 54 80 30"/>
+                <path class="steam-path" d="M120 92 C108 72 130 58 120 34"/>
+            </svg>
+            <img src="images/hero.jpg" alt="A warm cup of coffee on a saucer in the Coffee Lovers room" width="800" height="1276">
+        </div>
+    </div>
+</section>
+
+<!-- Experience -->
+<section class="experience" id="experience">
+    <div class="section-header">
+        <span class="section-subtitle">The Experience</span>
+        <h2>Three things we refuse to rush</h2>
+        <p>Roasting, brewing and the time you spend at the table.</p>
+    </div>
+    <div class="pillars-grid">
+        <div class="pillar-card">
+            <span class="pillar-num">01</span>
+            <h3>Roasted In-House</h3>
+            <p>Green beans from Yirgacheffe and Huila, roasted in five-kilo batches every Tuesday morning.</p>
+        </div>
+        <div class="pillar-card">
+            <span class="pillar-num">02</span>
+            <h3>Slow Brew Bar</h3>
+            <p>V60, Chemex and twelve-hour cold drip. Pick a bean and we will brew it in front of you.</p>
+        </div>
+        <div class="pillar-card">
+            <span class="pillar-num">03</span>
+            <h3>Room To Stay</h3>
+            <p>Long tables, soft corners, fast wifi and nobody hovering for your seat.</p>
+        </div>
+    </div>
+</section>
+
+<!-- Menu -->
+<section class="menu-section" id="menu">
+    <div class="section-header">
+        <span class="section-subtitle">The Menu</span>
+        <h2>What we are pouring today</h2>
+        <p>Everything is made to order. Oat milk available for every drink.</p>
+    </div>
+
+    <div class="filter-tabs" id="filterTabs">
+        <button class="tab-btn active" type="button" data-filter="all">All</button>
+        <button class="tab-btn" type="button" data-filter="coffee">Coffee</button>
+        <button class="tab-btn" type="button" data-filter="drinks">Drinks</button>
+        <button class="tab-btn" type="button" data-filter="desserts">Desserts</button>
+        <button class="tab-btn" type="button" data-filter="sandwiches">Sandwiches</button>
+    </div>
+
+    <div class="menu-grid" id="menuGrid">
+
+        <article class="menu-card" data-category="coffee">
+            <div class="menu-img-wrap">
+                <img src="images/espresso.jpg" alt="Espresso in a small glass cup" width="600" height="900" loading="lazy">
+                <span class="category-tag">Coffee</span>
+            </div>
+            <div class="menu-info">
+                <div class="menu-title-row"><h3>Espresso</h3><span class="price">45 EGP</span></div>
+                <p class="menu-desc">A double shot of the house blend, pulled short with a thick crema.</p>
+                <button class="add-btn" type="button" data-name="Espresso" data-price="45">Add to Cart</button>
+            </div>
+        </article>
+
+        <article class="menu-card" data-category="coffee">
+            <div class="menu-img-wrap">
+                <img src="images/flatwhite.jpg" alt="Flat white with latte art in a white cup" width="600" height="900" loading="lazy">
+                <span class="category-tag">Coffee</span>
+            </div>
+            <div class="menu-info">
+                <div class="menu-title-row"><h3>Flat White</h3><span class="price">75 EGP</span></div>
+                <p class="menu-desc">Two ristretto shots under a thin layer of silky steamed milk.</p>
+                <button class="add-btn" type="button" data-name="Flat White" data-price="75">Add to Cart</button>
+            </div>
+        </article>
+
+        <article class="menu-card" data-category="coffee">
+            <div class="menu-img-wrap">
+                <img src="images/cappuccino.jpg" alt="Cappuccino with latte art on a dark saucer" width="600" height="800" loading="lazy">
+                <span class="category-tag">Coffee</span>
+            </div>
+            <div class="menu-info">
+                <div class="menu-title-row"><h3>Cappuccino</h3><span class="price">65 EGP</span></div>
+                <p class="menu-desc">Equal parts espresso, hot milk and airy foam, dusted with cocoa.</p>
+                <button class="add-btn" type="button" data-name="Cappuccino" data-price="65">Add to Cart</button>
+            </div>
+        </article>
+
+        <article class="menu-card" data-category="coffee">
+            <div class="menu-img-wrap">
+                <img src="images/spanish-latte.jpg" alt="Layered Spanish latte in a tall glass" width="600" height="899" loading="lazy">
+                <span class="category-tag">Coffee</span>
+            </div>
+            <div class="menu-info">
+                <div class="menu-title-row"><h3>Spanish Latte</h3><span class="price">85 EGP</span></div>
+                <p class="menu-desc">Espresso and steamed milk sweetened with condensed milk, served in layers.</p>
+                <button class="add-btn" type="button" data-name="Spanish Latte" data-price="85">Add to Cart</button>
+            </div>
+        </article>
+
+        <article class="menu-card" data-category="drinks">
+            <div class="menu-img-wrap">
+                <img src="images/iced-matcha-latte.jpg" alt="Iced matcha latte in a glass" width="600" height="800" loading="lazy">
+                <span class="category-tag">Drinks</span>
+            </div>
+            <div class="menu-info">
+                <div class="menu-title-row"><h3>Iced Matcha Latte</h3><span class="price">95 EGP</span></div>
+                <p class="menu-desc">Stone-ground matcha whisked with cold milk and poured over ice.</p>
+                <button class="add-btn" type="button" data-name="Iced Matcha Latte" data-price="95">Add to Cart</button>
+            </div>
+        </article>
+
+        <article class="menu-card" data-category="drinks">
+            <div class="menu-img-wrap">
+                <img src="images/mint-lemonade.jpg" alt="Fresh mint lemonade in a clear cup" width="600" height="1066" loading="lazy">
+                <span class="category-tag">Drinks</span>
+            </div>
+            <div class="menu-info">
+                <div class="menu-title-row"><h3>Fresh Mint Lemonade</h3><span class="price">60 EGP</span></div>
+                <p class="menu-desc">Hand-squeezed lemon blended with fresh mint and crushed ice.</p>
+                <button class="add-btn" type="button" data-name="Fresh Mint Lemonade" data-price="60">Add to Cart</button>
+            </div>
+        </article>
+
+        <article class="menu-card" data-category="drinks">
+            <div class="menu-img-wrap">
+                <img src="images/hot-chocolate.jpg" alt="Hot chocolate topped with whipped cream" width="600" height="900" loading="lazy">
+                <span class="category-tag">Drinks</span>
+            </div>
+            <div class="menu-info">
+                <div class="menu-title-row"><h3>Hot Chocolate</h3><span class="price">70 EGP</span></div>
+                <p class="menu-desc">Dark chocolate melted into steamed milk, finished with cream.</p>
+                <button class="add-btn" type="button" data-name="Hot Chocolate" data-price="70">Add to Cart</button>
+            </div>
+        </article>
+
+        <article class="menu-card" data-category="desserts">
+            <div class="menu-img-wrap">
+                <img src="images/basque-cheesecake.jpg" alt="Slice of Basque burnt cheesecake on a plate" width="600" height="847" loading="lazy">
+                <span class="category-tag">Desserts</span>
+            </div>
+            <div class="menu-info">
+                <div class="menu-title-row"><h3>Basque Cheesecake</h3><span class="price">110 EGP</span></div>
+                <p class="menu-desc">Burnt on top, soft in the middle, baked without a crust.</p>
+                <button class="add-btn" type="button" data-name="Basque Cheesecake" data-price="110">Add to Cart</button>
+            </div>
+        </article>
+
+        <article class="menu-card" data-category="desserts">
+            <div class="menu-img-wrap">
+                <img src="images/pistachio-brownie.jpg" alt="Pistachio brownies stacked on a wooden plate" width="600" height="400" loading="lazy">
+                <span class="category-tag">Desserts</span>
+            </div>
+            <div class="menu-info">
+                <div class="menu-title-row"><h3>Pistachio Brownie</h3><span class="price">85 EGP</span></div>
+                <p class="menu-desc">Fudgy dark chocolate brownie with roasted pistachio and sea salt.</p>
+                <button class="add-btn" type="button" data-name="Pistachio Brownie" data-price="85">Add to Cart</button>
+            </div>
+        </article>
+
+        <article class="menu-card" data-category="desserts">
+            <div class="menu-img-wrap">
+                <img src="images/cinnamon-roll.jpg" alt="Freshly baked cinnamon rolls on parchment paper" width="600" height="900" loading="lazy">
+                <span class="category-tag">Desserts</span>
+            </div>
+            <div class="menu-info">
+                <div class="menu-title-row"><h3>Cinnamon Roll</h3><span class="price">75 EGP</span></div>
+                <p class="menu-desc">Baked every morning and finished with a cream cheese glaze.</p>
+                <button class="add-btn" type="button" data-name="Cinnamon Roll" data-price="75">Add to Cart</button>
+            </div>
+        </article>
+
+        <article class="menu-card" data-category="sandwiches">
+            <div class="menu-img-wrap">
+                <img src="images/chicken-pesto-panini.jpg" alt="Grilled chicken pesto panini on a wooden board" width="600" height="840" loading="lazy">
+                <span class="category-tag">Sandwiches</span>
+            </div>
+            <div class="menu-info">
+                <div class="menu-title-row"><h3>Chicken Pesto Panini</h3><span class="price">130 EGP</span></div>
+                <p class="menu-desc">Grilled chicken, basil pesto and mozzarella pressed until crisp.</p>
+                <button class="add-btn" type="button" data-name="Chicken Pesto Panini" data-price="130">Add to Cart</button>
+            </div>
+        </article>
+
+        <article class="menu-card" data-category="sandwiches">
+            <div class="menu-img-wrap">
+                <img src="images/halloumi-avocado-toast.jpg" alt="Grilled halloumi and avocado toast on a plate" width="600" height="800" loading="lazy">
+                <span class="category-tag">Sandwiches</span>
+            </div>
+            <div class="menu-info">
+                <div class="menu-title-row"><h3>Halloumi Avocado Toast</h3><span class="price">110 EGP</span></div>
+                <p class="menu-desc">Grilled halloumi and smashed avocado on sourdough with chili honey.</p>
+                <button class="add-btn" type="button" data-name="Halloumi Avocado Toast" data-price="110">Add to Cart</button>
+            </div>
+        </article>
+
+    </div>
+</section>
+
+<!-- Quote -->
+<section class="quote-banner">
+    <h2>&ldquo;Good coffee takes eight minutes. We think that is fair.&rdquo;</h2>
+    <p>The Coffee Lovers crew</p>
+</section>
+
+<!-- Footer -->
+<footer id="visit">
+    <div class="footer-grid">
+        <div class="footer-col">
+            <h4>Visit</h4>
+            <p>14 El Nasr Street, Maadi<br>Cairo, Egypt</p>
+        </div>
+        <div class="footer-col">
+            <h4>Hours</h4>
+            <p>Daily 8:00 AM &ndash; 11:00 PM<br>Kitchen closes at 10:30 PM</p>
+        </div>
+        <div class="footer-col">
+            <h4>Say Hello</h4>
+            <p>hello@coffeelovers.cafe<br>+20 100 555 0198</p>
+        </div>
+    </div>
+    <div class="footer-bottom">
+        <p>&copy; 2026 Coffee Lovers. All rights reserved.</p>
+    </div>
+</footer>
+
+<!-- Cart drawer -->
+<aside class="cart-modal" id="cartModal" aria-label="Your order">
+    <div class="cart-header">
+        <h3>Your Order</h3>
+        <button class="close-cart" id="closeCart" type="button" aria-label="Close cart">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+        <p class="menu-desc">Your cart is empty.</p>
+    </div>
+    <div class="cart-footer">
+        <div class="menu-title-row"><h3>Total</h3><span class="price" id="cartTotal">0 EGP</span></div>
+        <button class="add-btn" type="button" id="checkoutBtn">Checkout</button>
+    </div>
+</aside>
+
+<!-- Toast -->
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
